@@ -1,0 +1,12 @@
+import elAlambiqueViajero.*
+
+test "Luke viaja exitosamente a Bagdad y aumenta su contador" {
+    // Acción: Luke viaja a Bagdad (que no tiene restricciones)
+    luke.viajarA(bagdad) 
+    
+    // Verificación 1: ¿Visitó 1 lugar?
+    assert.equals(1, luke.lugaresVisitados())
+    
+    // Verificación 2: ¿El recuerdo es el de Bagdad?
+    assert.equals("bidón con petróleo crudo", luke.ultimoRecuerdo())
+}
